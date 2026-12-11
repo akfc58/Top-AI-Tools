@@ -690,3 +690,5 @@ Many thanks to these AI whisperers:
 <a href="https://github.com/ghimiresunil/Top-AI-Tools/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=ghimiresunil/Top-AI-Tools" />
 </a>
+
+| [Welcome 2027](https://welcome2027.org/) | Turn 1-3 photos into viral Goodbye 2026 & Welcome 2027 AI transition videos with zero prompts | Free + Paid |
